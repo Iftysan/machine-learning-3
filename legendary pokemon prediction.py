@@ -74,3 +74,5 @@ clf_model.fit(X_train, y_train)
 from sklearn.metrics import accuracy_score
 y_predict = clf_model.predict(X_test)
 accuracy_score(y_test, y_predict)
+
+#hello
